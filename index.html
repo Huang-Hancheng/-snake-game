@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>卡通贪吃蛇</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">Cute Snake Arcade</p>
+        <h1>卡通贪吃蛇</h1>
+      </div>
+      <div class="scoreboard" aria-label="分数面板">
+        <div class="score-card">
+          <span>当前分数</span>
+          <strong id="score">0</strong>
+        </div>
+        <div class="score-card">
+          <span>最高分</span>
+          <strong id="bestScore">0</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="controls-panel" aria-label="游戏控制">
+      <label class="difficulty-picker" for="difficulty">
+        <span>难度</span>
+        <select id="difficulty">
+          <option value="easy">简单</option>
+          <option value="normal" selected>普通</option>
+          <option value="hard">困难</option>
+        </select>
+      </label>
+      <div class="button-row">
+        <button id="startBtn" type="button">开始</button>
+        <button id="pauseBtn" type="button">暂停</button>
+        <button id="restartBtn" type="button">重开</button>
+      </div>
+    </section>
+
+    <section class="board-wrap" aria-label="游戏区域">
+      <canvas id="gameCanvas" width="560" height="560"></canvas>
+      <div id="overlay" class="overlay is-visible">
+        <h2 id="overlayTitle">准备开始</h2>
+        <p id="overlayText">选择难度后点击开始，用方向键或 WASD 控制小蛇。</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
